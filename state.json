@@ -1,5 +1,7 @@
 {
  "last_id": 53506635379,
- "failures": {},
+ "failures": {
+  "53506844777": 1
+ },
  "flickr_pages": 70
 }
